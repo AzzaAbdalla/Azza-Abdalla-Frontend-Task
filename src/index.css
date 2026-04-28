@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #e0fe13;
+  --color-secondary: #124830;
+  --font-league: "League Spartan", sans-serif;
+  --tracking-league: -0.02em;
+}
+
+@utility font-league-brand {
+  font-family: var(--font-league);
+  font-weight: 800;
+  letter-spacing: var(--tracking-league);
+  text-transform: uppercase;
+}
